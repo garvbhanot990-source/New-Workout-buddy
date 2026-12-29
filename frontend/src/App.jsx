@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import Account from './components/Account'
 import WorkoutCard from './components/WorkoutCard'
 import WorkoutForm from './components/WorkoutForm'
 import { useWorkoutContext } from './hooks/useWorkoutContext'
@@ -46,7 +47,10 @@ function App() {
             ))}
         </section>
 
-        <WorkoutForm />
+        <aside>
+          <Account />
+          <WorkoutForm />
+        </aside>
       </main>
     </>
   )

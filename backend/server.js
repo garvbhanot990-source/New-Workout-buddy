@@ -5,6 +5,11 @@ const app = require('./app')
 
 const PORT = process.env.PORT || 4000
 
+if (!process.env.JWT_SECRET) {
+  console.log('JWT_SECRET is missing, add it to .env or to Render')
+  process.exit(1)
+}
+
 // serve the built react app (used on render)
 app.use(express.static(path.join(__dirname, '../frontend/dist')))
 

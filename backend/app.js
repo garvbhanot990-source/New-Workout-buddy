@@ -1,10 +1,14 @@
 const express = require('express')
 const connectDB = require('./config/db')
 const workoutRoutes = require('./routes/workouts')
+const authRoutes = require('./routes/auth')
 
 const app = express()
 
 app.use(express.json())
+
+// register, login and protected (no database needed)
+app.use(authRoutes)
 
 const useDB = async (req, res, next) => {
   try {

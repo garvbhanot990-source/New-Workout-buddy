@@ -80,8 +80,12 @@ h1 {
   background: #e4e4e4;
 }
 
-.workout-form {
+.home aside {
   align-self: start;
+}
+
+.account {
+  margin-bottom: 36px;
 }
 
 .workout-form h3 {
@@ -130,6 +134,22 @@ h1 {
   border: 1px solid #e7195a;
   border-radius: 4px;
   color: #e7195a;
+  font-size: 14px;
+}
+
+.workout-form .link-btn {
+  background: none;
+  color: #1aac83;
+  padding: 10px 8px;
+}
+
+.success {
+  margin: 20px 0;
+  padding: 12px;
+  background: #eafaf4;
+  border: 1px solid #1aac83;
+  border-radius: 4px;
+  color: #137a5d;
   font-size: 14px;
 }
 
